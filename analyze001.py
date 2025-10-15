@@ -1,3 +1,4 @@
+import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -126,3 +127,4 @@ plt.show()
 
 df.to_csv(r"C:\Users\yashg\OneDrive\Desktop\project1\2000_dataset_cleaned.csv", index=False)
 print("✅ Cleaned dataset saved successfully!")
+
